@@ -1,0 +1,167 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Sarah Chen',
+    role: 'Marathon Runner',
+    avatar: 'SC',
+    rating: 5,
+    avatarColor: 'bg-pink-500',
+    quote: 'FitTrack completely transformed how I approach training. The analytics helped me shave 8 minutes off my marathon time. Absolutely incredible platform.',
+  },
+  {
+    id: 2,
+    name: 'Marcus Johnson',
+    role: 'CrossFit Coach',
+    avatar: 'MJ',
+    rating: 5,
+    avatarColor: 'bg-blue-500',
+    quote: 'I recommend FitTrack to every athlete I coach. The workout tracking is intuitive and the progress charts make it easy to see real improvement over time.',
+  },
+  {
+    id: 3,
+    name: 'Priya Sharma',
+    role: 'Yoga Instructor',
+    avatar: 'PS',
+    rating: 5,
+    avatarColor: 'bg-purple-500',
+    quote: 'The nutrition and mindfulness features are game-changing. I have lost 15kg in 6 months while feeling stronger and more energetic than ever.',
+  },
+  {
+    id: 4,
+    name: 'James Okoye',
+    role: 'Powerlifter',
+    avatar: 'JO',
+    rating: 5,
+    avatarColor: 'bg-amber-500',
+    quote: 'The strength tracking and PR notifications keep me motivated. FitTrack is the only app that actually understands how serious athletes train.',
+  },
+  {
+    id: 5,
+    name: 'Elena Volkov',
+    role: 'Triathlete',
+    avatar: 'EV',
+    rating: 5,
+    avatarColor: 'bg-cyan-500',
+    quote: 'Managing training across swimming, cycling, and running used to be a nightmare. FitTrack makes it effortless. Best investment in my athletic career.',
+  },
+]
+
+export const pricingPlans = [
+  {
+    id: 'free',
+    name: 'Free',
+    price: 0,
+    period: 'forever',
+    description: 'Perfect for getting started on your fitness journey.',
+    popular: false,
+    color: 'gray',
+    features: [
+      '3 workout templates',
+      'Basic progress tracking',
+      'Calorie counter',
+      '7-day history',
+      'Community access',
+    ],
+    missing: ['Advanced analytics', 'AI meal plans', 'Personal coaching', 'Unlimited history'],
+    cta: 'Get Started Free',
+  },
+  {
+    id: 'pro',
+    name: 'Pro',
+    price: 12,
+    period: 'month',
+    description: 'For dedicated athletes who want to push their limits.',
+    popular: true,
+    color: 'green',
+    features: [
+      'Unlimited workout templates',
+      'Advanced analytics & insights',
+      'AI-powered meal plans',
+      'Full history & exports',
+      'Priority support',
+      'Wearable sync',
+      'Custom goal setting',
+    ],
+    missing: ['Personal coaching'],
+    cta: 'Start 14-Day Free Trial',
+  },
+  {
+    id: 'elite',
+    name: 'Elite',
+    price: 29,
+    period: 'month',
+    description: 'The full suite for elite performance and coaching.',
+    popular: false,
+    color: 'orange',
+    features: [
+      'Everything in Pro',
+      '1-on-1 certified coaching',
+      'Custom training programs',
+      'Body composition analysis',
+      'Sleep & recovery tracking',
+      'Dedicated success manager',
+      'Early feature access',
+    ],
+    missing: [],
+    cta: 'Go Elite',
+  },
+]
+
+export const features = [
+  {
+    icon: 'Dumbbell',
+    title: 'Smart Workout Tracking',
+    description: 'Log workouts with intelligent suggestions, auto-progression, and form tips. Supports 300+ exercises with video guidance.',
+    color: 'text-primary-500',
+    bg: 'bg-primary-50 dark:bg-primary-950',
+  },
+  {
+    icon: 'Apple',
+    title: 'Nutrition Planning',
+    description: 'AI-powered meal plans tailored to your goals. Barcode scanner, macro tracking, and 2M+ food database.',
+    color: 'text-accent-500',
+    bg: 'bg-accent-50 dark:bg-orange-950',
+  },
+  {
+    icon: 'BarChart3',
+    title: 'Progress Analytics',
+    description: 'Beautiful charts showing strength gains, body composition changes, and performance trends over time.',
+    color: 'text-blue-500',
+    bg: 'bg-blue-50 dark:bg-blue-950',
+  },
+  {
+    icon: 'Users',
+    title: 'Community & Challenges',
+    description: 'Join challenges, share achievements, and stay motivated with a global community of 50K+ athletes.',
+    color: 'text-purple-500',
+    bg: 'bg-purple-50 dark:bg-purple-950',
+  },
+]
+
+export const stats = [
+  { value: '50K+', label: 'Active Athletes' },
+  { value: '2M+', label: 'Workouts Logged' },
+  { value: '98%', label: 'Goal Achievement' },
+  { value: '4.9★', label: 'App Rating' },
+]
+
+export const howItWorks = [
+  {
+    step: '01',
+    title: 'Sign Up & Set Goals',
+    description: 'Create your profile in 2 minutes. Tell us your goals, current fitness level, and what drives you.',
+    icon: 'UserPlus',
+  },
+  {
+    step: '02',
+    title: 'Get Your Plan',
+    description: 'Our AI builds a personalized workout and nutrition plan tailored exactly to your goals and schedule.',
+    icon: 'Sparkles',
+  },
+  {
+    step: '03',
+    title: 'Track & Crush It',
+    description: 'Log workouts, meals, and progress. Watch yourself transform with data-driven insights every step of the way.',
+    icon: 'TrendingUp',
+  },
+]
